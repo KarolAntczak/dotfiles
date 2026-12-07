@@ -23,3 +23,7 @@
 	path = git-xet
 	args = transfer
 	concurrent = true
+[push]
+	autoSetupRemote = true
+[fetch]
+	prune = true
