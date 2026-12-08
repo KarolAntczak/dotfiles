@@ -52,8 +52,8 @@ recursive = true
 builtin = "Rosé Pine"
 
 [theme.templates]
-builtin_ids = ["gtk3", "gtk4", "hyprland", "kitty"]
-community_ids = ["hyprfm"]
+builtin_ids = ["gtk3", "gtk4", "hyprland", "kitty", "luciole"]
+community_ids = []
 
 # Darker kitty background that follows the theme; rendered after the built-in
 # kitty template and included below it in kitty.conf.
