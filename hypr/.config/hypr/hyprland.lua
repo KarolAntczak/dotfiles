@@ -34,6 +34,7 @@ hl.config({
         disable_hyprland_logo    = true,
         disable_splash_rendering = true,
         bell_sound               = "none",
+        focus_on_activate        = true,
     },
     input = {
         kb_layout    = "pl",
